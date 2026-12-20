@@ -1,0 +1,10 @@
+PAKET PWA - APLIKASI KATARAK
+
+Isi: index.html, manifest.json, sw.js, folder icons/
+
+Cara pakai dengan PWABuilder:
+1. Upload semua file (tetap dalam struktur foldernya) ke hosting HTTPS,
+   misalnya GitHub Pages, Netlify, atau Vercel.
+2. Buka pwabuilder.com, tempel URL situsnya, lalu klik Start.
+3. Setelah skor PWA muncul, klik Package for stores dan pilih Android (APK/AAB)
+   atau platform lain.
